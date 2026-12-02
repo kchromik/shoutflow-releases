@@ -118,5 +118,61 @@
 &lt;/ul&gt;</description>
       <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v1.24.0/WhisperBar-1.24.0.dmg" length="35948115" type="application/octet-stream" sparkle:edSignature="VbcXPkSTBLfvKJGgi5ism0OPBj9Me06LzbMscYBiGGsZ1GQu5AvjL6bmaiDMBhK5exmocb01In8k/cbKyDXICw==" />
     </item>
+    <item>
+      <title>WhisperBar 2.0.0</title>
+      <link>https://github.com/kchromik/shoutflow-releases/releases/tag/v2.0.0</link>
+      <pubDate>Wed, 02 Dec 2026 12:57:19 +0000</pubDate>
+      <sparkle:version>75</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="en">&lt;h2&gt;New&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Choose Parakeet Ultra for local dictation, file transcription, and meetings. Download it from Hugging Face and switch between Ultra and v3 in Settings.&lt;/li&gt;
+&lt;li&gt;Import an audio or video file as a meeting transcript with speaker labels, timestamps, and playback, or choose a plain transcript.&lt;/li&gt;
+&lt;li&gt;Recognize calls in native apps and browsers, including Zoom, Teams, Google Meet, and Slack huddles. Start recording from the pill with the service’s name and icon, follow your mute button, and dictate during the call.&lt;/li&gt;
+&lt;li&gt;Mark moments and add notes or tasks during meetings. Click a transcript timestamp or a summary source to hear the original audio.&lt;/li&gt;
+&lt;li&gt;The menu bar offers audio recovery only for unfinished dictations, including failed enhancement or delivery. Pending recordings stay on your Mac and survive a restart.&lt;/li&gt;
+&lt;li&gt;Follow live dictation in the floating widget or below the menu bar. Choose a compact or three-line preview and set its language independently of the final transcript.&lt;/li&gt;
+&lt;li&gt;Dictate punctuation and paragraph breaks in German and English, with an optional command prefix.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Improved&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;The dictation pill opens as the microphone starts. You can begin speaking as soon as the recording indicator turns red, even when enhancement is enabled.&lt;/li&gt;
+&lt;li&gt;Choose when local transcription and enhancement models are unloaded independently.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Dismissing a meeting banner keeps it hidden for that call. You can still start recording from the menu bar, even after a temporary loss of call detection.&lt;/li&gt;
+&lt;li&gt;Recording stays with the meeting you selected during setup. Browser recordings ask for confirmation before including audio from other tabs and windows.&lt;/li&gt;
+&lt;li&gt;Remote speakers keep separate labels when your microphone is silent.&lt;/li&gt;
+&lt;li&gt;Dictation audio remains available for recovery when an editor rejects a paste or the target changes.&lt;/li&gt;
+&lt;li&gt;Spoken selection commands now respect the transcription model’s unload setting. Dictated punctuation survives enhancement when speech recognition already rendered the symbol.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <description xml:lang="de">&lt;h2&gt;Neu&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Wähle Parakeet Ultra für lokale Diktate, Dateitranskripte und Meetings. Lade das Modell von Hugging Face und wechsle in den Einstellungen zwischen Ultra und v3.&lt;/li&gt;
+&lt;li&gt;Importiere Audio- oder Videodateien als Meetingtranskript mit Sprecherzuordnung, Zeitstempeln und Wiedergabe oder als reines Texttranskript.&lt;/li&gt;
+&lt;li&gt;WhisperBar erkennt Anrufe in Apps und Browsern, darunter Zoom, Teams, Google Meet und Slack-Huddles. Starte die Aufnahme über die Anzeige mit Name und Symbol des Dienstes, übernimm den Stummschaltstatus und diktiere während des Anrufs.&lt;/li&gt;
+&lt;li&gt;Markiere wichtige Stellen und füge während eines Meetings Notizen oder Aufgaben hinzu. Über Zeitstempel im Transkript oder Quellen in der Zusammenfassung kannst du den Originalton anhören.&lt;/li&gt;
+&lt;li&gt;Im Menü lassen sich offene Diktate wiederherstellen, etwa nach einer fehlgeschlagenen Textverbesserung oder Ausgabe. Offene Aufnahmen bleiben auf deinem Mac und sind nach einem Neustart weiter verfügbar.&lt;/li&gt;
+&lt;li&gt;Verfolge dein Diktat live im schwebenden Widget oder unter der Menüleiste. Wähle eine kompakte oder dreizeilige Vorschau und stelle deren Sprache unabhängig vom endgültigen Transkript ein.&lt;/li&gt;
+&lt;li&gt;Diktiere Satzzeichen und Absatzumbrüche auf Deutsch und Englisch, bei Bedarf mit einem Befehlspräfix.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Verbessert&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Die Diktatanzeige öffnet sich bereits beim Start des Mikrofons. Sobald die Aufnahmeanzeige rot ist, kannst du auch bei aktivierter Textverbesserung lossprechen.&lt;/li&gt;
+&lt;li&gt;Lege getrennt fest, wann lokale Modelle für Transkription und Textverbesserung aus dem Speicher entladen werden.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Behoben&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Ein geschlossenes Meeting-Banner bleibt für den laufenden Anruf ausgeblendet. Du kannst die Aufnahme weiterhin über die Menüleiste starten, auch nach einer kurzen Unterbrechung der Anruferkennung.&lt;/li&gt;
+&lt;li&gt;Die Aufnahme bleibt dem ausgewählten Meeting zugeordnet. Bei Browseraufnahmen fragt WhisperBar nach, bevor auch Ton aus anderen Tabs und Fenstern aufgenommen wird.&lt;/li&gt;
+&lt;li&gt;Andere Teilnehmer behalten ihre Sprecherzuordnung, auch wenn dein Mikrofon stumm ist.&lt;/li&gt;
+&lt;li&gt;Die Diktataufnahme lässt sich wiederherstellen, wenn das Einfügen abgelehnt wird oder sich das Zielfenster ändert.&lt;/li&gt;
+&lt;li&gt;Gesprochene Befehle für markierten Text berücksichtigen die Einstellung zum Entladen des Transkriptionsmodells. Bereits erkannte Satzzeichen bleiben bei der Textverbesserung erhalten.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.0.0/WhisperBar-2.0.0.dmg" length="36371543" type="application/octet-stream" sparkle:edSignature="r4lAxKVwFW7evRaTlC4ljrAHWD1Gbx4NQv8Z22H5n3ZFvHEN6kapkAd2YjBj9YPzIqbh/OHLS8AumQdZvUXNBQ==" />
+    </item>
   </channel>
 </rss>
