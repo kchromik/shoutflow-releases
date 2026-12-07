@@ -174,5 +174,25 @@
 &lt;/ul&gt;</description>
       <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.0.0/WhisperBar-2.0.0.dmg" length="36371543" type="application/octet-stream" sparkle:edSignature="r4lAxKVwFW7evRaTlC4ljrAHWD1Gbx4NQv8Z22H5n3ZFvHEN6kapkAd2YjBj9YPzIqbh/OHLS8AumQdZvUXNBQ==" />
     </item>
+    <item>
+      <title>WhisperBar 2.0.1</title>
+      <link>https://github.com/kchromik/shoutflow-releases/releases/tag/v2.0.1</link>
+      <pubDate>Mon, 07 Dec 2026 09:47:06 +0000</pubDate>
+      <sparkle:version>76</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="en">&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;WhisperBar automatically deletes temporary dictation recovery recordings after 24 hours, both on launch and while the app is running. An active recovery can finish before its recording is removed.&lt;/li&gt;
+&lt;li&gt;Improved the reliability of pasting dictated text and detecting when it has been inserted.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <description xml:lang="de">&lt;h2&gt;Behoben&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;WhisperBar löscht temporäre Diktat-Aufnahmen zur Wiederherstellung nach 24 Stunden automatisch, sowohl beim Start als auch bei laufender App. Eine laufende Wiederherstellung kann vor dem Löschen abgeschlossen werden.&lt;/li&gt;
+&lt;li&gt;Diktierter Text wird zuverlässiger eingefügt und das erfolgreiche Einfügen zuverlässiger erkannt.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.0.1/WhisperBar-2.0.1.dmg" length="36369181" type="application/octet-stream" sparkle:edSignature="5yNLsklJMGLzqFqMJ17jMacIhbBGEOk7gbVEJV6Ql/iBAzDQYKPmOwxIuMfQjlsTy+GaxDn/8SmjwU2etmNVBA==" />
+    </item>
   </channel>
 </rss>
