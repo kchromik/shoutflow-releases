@@ -194,5 +194,23 @@
 &lt;/ul&gt;</description>
       <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.0.1/WhisperBar-2.0.1.dmg" length="36369181" type="application/octet-stream" sparkle:edSignature="5yNLsklJMGLzqFqMJ17jMacIhbBGEOk7gbVEJV6Ql/iBAzDQYKPmOwxIuMfQjlsTy+GaxDn/8SmjwU2etmNVBA==" />
     </item>
+    <item>
+      <title>WhisperBar 2.0.2</title>
+      <link>https://github.com/kchromik/shoutflow-releases/releases/tag/v2.0.2</link>
+      <pubDate>Wed, 09 Dec 2026 08:15:41 +0000</pubDate>
+      <sparkle:version>77</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="en">&lt;h2&gt;Fixed&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Automatic Enter works again after dictation in the Orca terminal.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <description xml:lang="de">&lt;h2&gt;Behoben&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Nach einem Diktat im Orca-Terminal wird Enter wieder automatisch ausgelöst.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.0.2/WhisperBar-2.0.2.dmg" length="36367923" type="application/octet-stream" sparkle:edSignature="qQNm4PZ3pdJ7Bwj8cVMzN8mRD7J7rdp/ut4wyWB/Teo+GApBnl1WM/UKHGx2wnuFaPvpi4mH8hzf2nuYFdzYBw==" />
+    </item>
   </channel>
 </rss>
