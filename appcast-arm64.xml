@@ -212,5 +212,33 @@
 &lt;/ul&gt;</description>
       <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.0.2/WhisperBar-2.0.2.dmg" length="36367923" type="application/octet-stream" sparkle:edSignature="qQNm4PZ3pdJ7Bwj8cVMzN8mRD7J7rdp/ut4wyWB/Teo+GApBnl1WM/UKHGx2wnuFaPvpi4mH8hzf2nuYFdzYBw==" />
     </item>
+    <item>
+      <title>WhisperBar 2.1.0</title>
+      <link>https://github.com/kchromik/shoutflow-releases/releases/tag/v2.1.0</link>
+      <pubDate>Mon, 14 Dec 2026 09:46:41 +0000</pubDate>
+      <sparkle:version>78</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="en">&lt;h3&gt;New&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;The new Whisper Turbo model for Swiss German transcribes dictation, audio files, and meetings into Standard German on your Mac. Meeting transcripts include speaker labels and appear after recording ends.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Fixed an issue where Meeting Mode could omit the microphone in Both when audio arrived on a secondary input channel.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <description xml:lang="de">&lt;h3&gt;Neu&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Mit dem neuen Whisper-Turbo-Modell für Schweizerdeutsch kannst du Diktate, Audiodateien und Meetings lokal auf deinem Mac auf Hochdeutsch transkribieren. Bei Meetings erscheint das Transkript mit Sprecherzuordnung nach der Aufnahme.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Behoben&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Ein Fehler wurde behoben, durch den der Meeting-Modus bei „Beides“ das Mikrofon auslassen konnte, wenn dessen Signal auf einem weiteren Eingangskanal lag.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.1.0/WhisperBar-2.1.0.dmg" length="36736602" type="application/octet-stream" sparkle:edSignature="3Pj8oOP8lepy1eUSZJ322e6z/TZuX6S0WGS3svbvYfQrRf/cke/vUFyGpEzcqbF+qvyhUMa659TKp1U/PPGUBg==" />
+    </item>
   </channel>
 </rss>
