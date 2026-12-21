@@ -240,5 +240,43 @@
 &lt;/ul&gt;</description>
       <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.1.0/WhisperBar-2.1.0.dmg" length="36736602" type="application/octet-stream" sparkle:edSignature="3Pj8oOP8lepy1eUSZJ322e6z/TZuX6S0WGS3svbvYfQrRf/cke/vUFyGpEzcqbF+qvyhUMa659TKp1U/PPGUBg==" />
     </item>
+    <item>
+      <title>WhisperBar 2.2.0</title>
+      <link>https://github.com/kchromik/shoutflow-releases/releases/tag/v2.2.0</link>
+      <pubDate>Mon, 21 Dec 2026 10:23:08 +0000</pubDate>
+      <sparkle:version>79</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="en">&lt;h3&gt;New&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;You can now dictate offline in Luxembourgish with LuxASR Medium. Find it under “Specialty models” during setup or in Settings.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Improved&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Improvements to Meeting Mode and new filters in History.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;On macOS 27.3 and later, WhisperBar opens the right pane in System Settings and shows you how to enable automatic text insertion in all apps. A green checkmark appears when WhisperBar detects the permission.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <description xml:lang="de">&lt;h3&gt;Neu&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Mit LuxASR Medium kannst du jetzt offline auf Luxemburgisch diktieren. Du findest das Modell bei der Einrichtung und in den Einstellungen unter „Spezialmodelle“.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Verbessert&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Verbesserungen im Meeting-Modus und neue Filter in der Historie.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;Behoben&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Ab macOS 27.3 öffnet WhisperBar die passende Systemeinstellung und zeigt dir Schritt für Schritt, wie du das automatische Einfügen in allen Apps erlaubst. Der grüne Haken erscheint, sobald WhisperBar die Freigabe erkennt.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.2.0/WhisperBar-2.2.0.dmg" length="37541058" type="application/octet-stream" sparkle:edSignature="vYePdtqsXKXEQy7ty6tud3jMgExY2HiLJgMW4/Kr9E8YHhAt6Bibh+iaw4CyE/RDU1KvlDt4vVJnaoWM+6AFCg==" />
+    </item>
   </channel>
 </rss>
