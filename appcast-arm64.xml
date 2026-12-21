@@ -278,5 +278,23 @@
 &lt;/ul&gt;</description>
       <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.2.0/WhisperBar-2.2.0.dmg" length="37541058" type="application/octet-stream" sparkle:edSignature="vYePdtqsXKXEQy7ty6tud3jMgExY2HiLJgMW4/Kr9E8YHhAt6Bibh+iaw4CyE/RDU1KvlDt4vVJnaoWM+6AFCg==" />
     </item>
+    <item>
+      <title>WhisperBar 2.2.1</title>
+      <link>https://github.com/kchromik/shoutflow-releases/releases/tag/v2.2.1</link>
+      <pubDate>Mon, 21 Dec 2026 14:34:44 +0000</pubDate>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description xml:lang="en">&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;On macOS 27.3 and later, WhisperBar now inserts dictated text automatically even when you grant access only to selected apps. A green checkmark confirms the permission during setup and in Settings.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <description xml:lang="de">&lt;h3&gt;Behoben&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Ab macOS 27.3 funktioniert das automatische Einfügen jetzt auch, wenn du nur einzelne Apps freigibst. Bei der Einrichtung und in den Einstellungen zeigt ein grüner Haken die Freigabe an.&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kchromik/shoutflow-releases/releases/download/v2.2.1/WhisperBar-2.2.1.dmg" length="37542299" type="application/octet-stream" sparkle:edSignature="P5BhG1jVdqR+aeZRhXQvIBFUNET+jMwNcjVBnBDuaNkseis1Kov+jklOqs7P37dhdIwOTqNpfPd9wTHichVgAQ==" />
+    </item>
   </channel>
 </rss>
